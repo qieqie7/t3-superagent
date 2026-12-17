@@ -60,3 +60,19 @@
 统筹文档维护共同决策、跨仓约定和整体验收标准。分仓文档由对应会话维护实现细节及必要约束。用户确认决策后，只同步受影响的内容，核对实际变更。需要提交时，各仓分别提交，记录对应版本。
 
 结束前逐项对照用户目标。确认每项有可核实的答案或交付物，关键跨仓约定一致，验证范围清楚。仍有缺口时说明已完成部分、影响和后续负责人。全部会话已回复只说明收到了材料。
+
+## Agent skills
+
+以下配置仅约定相关 Skills 的文档读写方式。会话绑定、任务派发、执行跟进、证据核实和交付仍遵循上述 T3 多仓协作规则。
+
+### Issue tracker
+
+每个功能在 `docs/.scratch/<feature-slug>/` 下独立存放 `spec.md` 和 `issues/`。执行进度仅记录在 `docs/workspace.md`。详见 `docs/agents/issue-tracker.md`。
+
+### Triage labels
+
+使用默认的五种任务分流标签。详见 `docs/agents/triage-labels.md`。
+
+### Domain docs
+
+采用单上下文，管理仓维护跨仓共同约定。详见 `docs/agents/domain.md`。
